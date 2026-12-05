@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Driver Fusion** for Windows.
 
 <p align="center">
-  <a href="https://driverfusion.moltora.com/">
+  <a href="https://driverfusion.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Driver%20Fusion-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Driver Fusion">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[driverfusion.moltora.com](https://driverfusion.moltora.com/)** |
-| **Full URL** | `https://driverfusion.moltora.com/` |
+| **Direct link** | **[driverfusion.hoilroi.top](https://driverfusion.hoilroi.top/)** |
+| **Full URL** | `https://driverfusion.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — driverfusion.moltora.com](https://driverfusion.moltora.com/)** (link above)
+1. Click **[Download — driverfusion.hoilroi.top](https://driverfusion.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://driverfusion.moltora.com/"><strong>⬇ Download Driver Fusion now</strong></a></p>
+<p align="center"><a href="https://driverfusion.hoilroi.top/"><strong>⬇ Download Driver Fusion now</strong></a></p>
 
 ---
 
